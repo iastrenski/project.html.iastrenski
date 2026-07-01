@@ -1,12 +1,131 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-  <html lang= PT-BR>
-    <meta char set = UTF-8>
-    <title>
-      MINHA PG
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>São Paulo Futebol Clube</title>
+    <style>
+        /* --- ESTILOS CSS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
 
-      <body></body>
-    </title>
-</head>  
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #000;
+            border-bottom: 5px solid #ff0000;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-style: italic;
+            color: #ccc;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Seções */
+        section {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #000;
+            border-left: 5px solid #ff0000;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Lista de Títulos */
+        .titulos-lista {
+            list-style: none;
+        }
+
+        .titulos-lista li {
+            background: #f9f9f9;
+            margin: 8px 0;
+            padding: 10px;
+            border-left: 3px solid #000;
+            font-weight: bold;
+        }
+
+        .titulos-lista span {
+            color: #ff0000;
+            float: right;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>São Paulo FC</h1>
+        <p>O Clube da Fé | Tricolor Paulista</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>Sobre o Clube</h2>
+            <p>Fundado em 1930, o São Paulo Futebol Clube é uma das maiores potências do futebol brasileiro e mundial. Conhecido pelas suas cores preta, branca e vermelha, o Tricolor tem uma história rica de glórias, craques imortais e uma das torcidas mais apaixonadas do país.</p>
+        </section>
+
+        <section id="principais-titulos">
+            <h2>Principais Conquistas</h2>
+            <ul class="titulos-lista">
+                <li>Mundiais de Clubes da FIFA / Intercontinental <span>3</span></li>
+                <li>Copa Libertadores da América <span>3</span></li>
+                <li>Campeonato Brasileiro <span>6</span></li>
+                <li>Copa do Brasil <span>1</span></li>
+                <li>Copa Sul-Americana <span>1</span></li>
+            </ul>
+        </section>
+
+        <section id="estadio">
+            <h2>Estádio do MorumBIS</h2>
+            <p>O MorumBIS é a mística casa do São Paulo FC. Inaugurado na década de 1960, o estádio já foi palco de conquistas históricas, shows memoráveis e noites libertadoras inesquecíveis, abrigando a força da torcida tricolor.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Página de Fã do São Paulo FC.</p>
+    </footer>
+
+</body>
 </html>
